@@ -1,1 +1,1 @@
-Access our GitHub Scavenger Hunt [here](https://docs.google.com/forms/d/e/1FAIpQLScJQaSERSI2Not6WUh1j7VyntMhJ_v1IlPY7ibXz2vp05ibYg/viewform?usp=sf_link). 
+Access our GitHub Scavenger Hunt [HERE](https://docs.google.com/forms/d/e/1FAIpQLScJQaSERSI2Not6WUh1j7VyntMhJ_v1IlPY7ibXz2vp05ibYg/viewform?usp=sf_link). 
