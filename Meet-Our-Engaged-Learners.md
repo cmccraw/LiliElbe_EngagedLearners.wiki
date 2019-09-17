@@ -12,7 +12,7 @@ Please add your name, pronouns, GitHub handle (@blahblah), and your initials in 
 - Melissa Elezovic – she/her/hers – @melezovic – ME
 - Kritika Dabral – she/her/hers – @kdabral - KD
 - Diosa Bahe – she/her/hers – @d-bahe – DB
-- Colin O'Connell - @coconnell22 – he/him/his - CO
+- Colin O'Connell - he/him/his – @coconnell22 - CO
 - Josh Brockland - he/him/his - @JBrockland- JB
 - Orion Elrod - he/him/his or they/them/theirs - @orionelrod - OE
 -
