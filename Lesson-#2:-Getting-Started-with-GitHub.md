@@ -12,7 +12,7 @@ Each Learner is tasked with creating a GitHub account. GitHub Guides - [https://
 
 4. Verify your email address via your email - you will receive a verification email via GitHub.
 
-5. **Immediately send your GitHub username/handle (example: @blahblah) to me via email - cmccraw@luc.edu** so I can invite you as a collaborator on this repo.  
+5. **Immediately send your GitHub username/handle (example: @blahblah) to me via email - cmccraw@luc.edu** so I can invite you as a collaborator on this repo. Check your e-mail to confirm my invitation for you to be a collaborator on this repo.   
 
 6. Navigate back to our class repository - http://bit.ly/ELfall19. 
  
