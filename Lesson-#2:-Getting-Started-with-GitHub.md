@@ -1,6 +1,6 @@
 Here is the quick, shareable link to our GitHub Repository - http://bit.ly/ELfall19.   
   
-Each Learner is tasked with creating a GitHub account within our first week of February class meetings. GitHub Guides - [https://guides.github.com](https://guides.github.com) - is a great resource for learning more about using GitHub.   
+Each Learner is tasked with creating a GitHub account. GitHub Guides - [https://guides.github.com](https://guides.github.com) - is a great resource for learning more about using GitHub.   
   
 ## Steps to Creating an Account      
   
