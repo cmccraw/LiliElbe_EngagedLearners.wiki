@@ -12,10 +12,11 @@ Each Learner is tasked with creating a GitHub account. GitHub Guides - [https://
 
 4. Verify your email address via your email - you will receive a verification email via GitHub.
 
-5. **Immediately send your GitHub username/handle (example: @blahblah) to me via email - cmccraw@luc.edu** so I can invite you as a collaborator on this repo. Check your e-mail to confirm my invitation for you to be a collaborator on this repo.   
+5. **Immediately give your GitHub username/handle (example: @blahblah) to me via email - cmccraw@luc.edu** so I can invite you as a collaborator on this repo. Check your e-mail to confirm my invitation for you to be a collaborator on this repo.   
 
 6. Navigate back to our class repository - http://bit.ly/ELfall19. 
- 
-7. Click on “watch” (in the upper right-hand corner of our class repository) in order for an email to be sent to you any time anyone updates something in our GitHub repository. _You need to verify your account via your email address before you will be able to complete this step._   
 
-8. Click on “star” (also in the upper right-hand corner) so our class repository appears on your main GitHub dashboard/newsfeed. _You need to verify your account via your email address before you will be able to complete this step._ 
+7. Click on “star” (also in the upper right-hand corner) so our class repository appears on your main GitHub dashboard/newsfeed. _You need to verify your account via your email address before you will be able to complete this step._ 
+
+8. If you want to, click on “watch” (in the upper right-hand corner of our class repository) in order for an email to be sent to you any time anyone updates something in our GitHub repository. _You need to verify your account via your email address before you will be able to complete this step._   
+
