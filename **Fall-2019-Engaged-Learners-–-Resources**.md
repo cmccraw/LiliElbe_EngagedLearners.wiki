@@ -1,13 +1,12 @@
 Welcome to the LiliElbe_EngagedLearners wiki! Here you will find pages for all of the resources referenced on the [technical syllabus](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/README.md#technical-syllabus). 
 
-# Fall 2019 Resources:
+# Fall 2019 Quick Links:
 - :house: [Our Sakai Homepage](https://sakai.luc.edu/portal/site/ENGL_283_08E_6154_1196)        
 - :chart_with_upwards_trend: [Engaged Learners' Hours Tracking Spreadsheet] *forthcoming* 
 - :family: [Meet our Fall 2019 Engaged Learners](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Meet-Our-Engaged-Learners)
 - :calendar: [Technical Syllabus](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/README.md#technical-syllabus)
 - :handshake: [Engaged Learners GitHub Workflow + Digital Etiquette Expectations](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Our-GitHub-Workflow---Digital-Etiquette-Expectations) 
 - ➕[Additional Resources](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Additional-Resources)
-
 
 # Group Project Pages:
 - :memo: [**Encoding**](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Group-Project:-Encoding)   
