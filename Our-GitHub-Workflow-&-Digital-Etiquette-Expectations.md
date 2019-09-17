@@ -1,1 +1,17 @@
-*forthcoming*
+# Digital Etiquette Expectations  
+**This GitHub repository is PUBLIC.** Therefore, it is important that you **maintain a professional, scholarly persona** in this digital space. Thus, civil behavior is required from each of you and **appropriate citations are required** when referencing source materials.
+
+Since we are working in a collaborative digital space **please be careful not to delete or edit other student's work**. Just as in the classroom, it is important that we **maintain mutual consideration and respect for each other**. Note: GitHub provides detailed edit logs (see examples: [this page's history](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Working-in-GitHub/_history) or [the repository's commit history](https://github.com/RJP43/LiliElbe_EngagedLearners/commits/master)) that will allow us to revert to earlier versions in the case of accidental deletions; please contact cmccraw@luc.edu ASAP if this occurs.
+
+Because every student is added as a direct collaborator of this repository, you all have the ability to delete/change any part of this repository including these wiki pages; therefore, **it is extremely important that you are navigating this space in a careful manner so as to not delete or change any of my instructions, lessons, or exercises**.   
+    
+# GitHub Workflow    
+We will add each of you as collaborators on this repository. Please note that you will be removed as collaborators at the end of the semester to prevent accidental editing; however, _**your time as a collaborator on this project will forever exist in this repository's history and the repository will remain public**_. We have structured this course so students interacting with the course materials and exercises can visit the repository merely as a course website/resource or commit to engaging in our social encoding community.  
+  
+*To download a file, navigate to the file on GitHub and on the right side near the top of the file's content click the button that gives you the "Raw" view of the file. From there you can copy and paste or right click and save.*  
+   
+## Using our [Issues Board](https://github.com/RJP43/LiliElbe_EngagedLearners/issues)      
+The issues board is where we expect the most interaction between learners. While the board hosts our specific discussion threads assignments, it is also a place for learners to come with assignment questions and to request course and project assistance. _**Think of this space as a community discussion thread.**_    
+
+>> Like most social media sites, GitHub allows you to **mention and notify someone by placing the `@` symbol before the users handle**. Please refer to our [list of Engaged Learners and their pronouns](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Meet-Our-Engaged-Learners) to grab fellow repository collaborators' handles if you wish to "ping" someone in particular.  
+    
