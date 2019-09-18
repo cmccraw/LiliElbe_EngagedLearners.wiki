@@ -15,7 +15,7 @@ Please add your name, pronouns, GitHub handle (@blahblah), and your initials in 
 - Colin O'Connell - he/him/his – @coconnell22 - CO
 - Josh Brockland - he/him/his - @JBrockland- JB
 - Orion Elrod - he/him/his or they/them/theirs - @orionelrod - OE
--
+- Malone Simmons – she/her/hers – @ msimmons5 – MOS
 -
 -
 -
