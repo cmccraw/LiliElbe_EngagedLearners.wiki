@@ -20,5 +20,10 @@ Please add your name, pronouns, GitHub handle (@blahblah), and your initials in 
 - Megan Fries - she/her/hers - @mfries2 - MF
 - Phylicia Hall – she/her/hers – @Phyhall – PMH
 - John Meehan – he/him/his – @meehanjm – JM
--
--
+- Laura Patricio-Bellizzi - @lpatriciobellizzi - she/her/hers - LPB
+- Maddie Nesbitt - she/her/hers - @m-nesbitt - MN
+- Dove Rebmann – she/her/hers - @doverebmann - DLR
+- Susan VanDerveer - she/her/hers - svanderveer - SWV
+- Brenda Torres - she/her/hers - @btorres34 - BT
+- Molly Kaull  - 
+- Mylinh Lam - 
