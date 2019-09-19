@@ -19,6 +19,6 @@ Please add your name, pronouns, GitHub handle (@blahblah), and your initials in 
 - Natasha Aranda - she/her/hers - @natashaaranda - NMA
 - Megan Fries - she/her/hers - @mfries2 - MF
 - Phylicia Hall – she/her/hers – @Phyhall – PMH
--
+- John Meehan – he/him/his – @meehanjm – JM
 -
 -
