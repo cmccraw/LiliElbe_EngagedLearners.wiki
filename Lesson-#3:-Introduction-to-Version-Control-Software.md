@@ -30,4 +30,4 @@ Please use the [GitHub Help Tutorial on basic writing and formatting syntax](htt
 # GitHub Vocabulary
 pulling, pushing, forking, cloning
 
-# Using GitHub Through Command Line
+# Working with Git at Command Line
