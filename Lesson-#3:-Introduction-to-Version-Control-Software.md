@@ -1,11 +1,11 @@
 ### Contents:
-1. [What is "Version Control Software"?](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%233%3A-Introduction-to-Version-Control-Software/_edit#what-is-version-control-software)
-2. [Git vs. GitHub vs. GitLab](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%233%3A-Introduction-to-Version-Control-Software/_edit#git-vs-github-vs-gitlab)
-3. [Uploading and Downloading Files on GitHub](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%233%3A-Introduction-to-Version-Control-Software/_edit#uploading-and-downloading-files-on-github)
-4. [Uploading and Downloading Files on GitHub](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%233%3A-Introduction-to-Version-Control-Software/_edit#uploading-and-downloading-files-on-github)
-5. [Markdown](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%233%3A-Introduction-to-Version-Control-Software/_edit#markdown)
-6. [GitHub Vocabulary](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%233%3A-Introduction-to-Version-Control-Software/_edit#github-vocabulary)
-7. [Working with Git at Command Line](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%233%3A-Introduction-to-Version-Control-Software/_edit#working-with-git-at-command-line)
+1. [What is "Version Control Software"?](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%233:-Introduction-to-Version-Control-Software#what-is-version-control-software)
+2. [Git vs. GitHub vs. GitLab](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%233%3A-Introduction-to-Version-Control-Software#git-vs-github-vs-gitlab)
+3. [Uploading and Downloading Files on GitHub](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%233%3A-Introduction-to-Version-Control-Software#uploading-and-downloading-files-on-github)
+4. [Uploading and Downloading Files on GitHub](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%233%3A-Introduction-to-Version-Control-Software#uploading-and-downloading-files-on-github)
+5. [Markdown](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%233%3A-Introduction-to-Version-Control-Software#markdown)
+6. [GitHub Vocabulary](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%233%3A-Introduction-to-Version-Control-Software#github-vocabulary)
+7. [Working with Git at Command Line](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%233%3A-Introduction-to-Version-Control-Software#working-with-git-at-command-line)
 
 # What is "Version Control Software"?
 
