@@ -1,11 +1,11 @@
 # Installing oXygen
 
-We will use a program called _oXygen XML Editor_ for our XML encoding this semester. Many thanks to [SyncroSoft](http://www.sync.ro) for generously contributing complimentary extended oXygen XML editor trial licenses for the use of our Engaged Learning course.
-
-On the computer that you will primarily be using for this class, please download and install: the [oXygen XML Editor](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html).  
- 
 ![oXygen XML Editor Logo](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/oxygen190x62.png)  
 
+We will use a program called _oXygen XML Editor_ for our XML encoding this semester. Many thanks to [SyncroSoft](http://www.sync.ro) for generously contributing complimentary extended oXygen XML Editor trial licenses for the use of our Engaged Learning course.
+
+On the computer that you will primarily be using for this class, please download and install: [the oXygen XML Editor](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html).  
+ 
 ## Notes for Installation  
   
 1. Select the installation that fits your platform: Windows, Mac, or Linux and version (32 or 64-bit).
