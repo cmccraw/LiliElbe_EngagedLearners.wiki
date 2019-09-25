@@ -20,3 +20,34 @@ On the computer that you will primarily be using for this class, please download
 
 ## Registering oXygen on Your Computer
 
+1. Go into the oXygen Editor, and on the top file menu, find `Help` > `Register`.   
+  
+2. In the dialog box, copy and paste all lines of the license key. You will need to paste in the entire license key including the start and end markers.  
+
+## Example of license key start and end markers      
+````
+------START-LICENSE-KEY------
+
+[license key here]
+
+-------END-LICENSE-KEY-------
+````  
+  
+:point_right:**Don't worry if oXygen looks baffling at first--we'll be orienting you to it!**:point_left:  
+  
+# Tips for using oXygen  
+The default oXygen layout is full of features and panels that may not be pertinent to you: you can customize your screen by closing all the smaller windows/boxes that surround the file you’re editing.  
+  
+When you type an open angle bracket, oXygen will know that you’re typing an element, so it will show you a list of the elements available. These are elements available according to the schema associated with the XML.  
+   
+If you put your cursor inside an open tag (after the element’s name) and type a space, oXygen will provide a list of the available attributes.  
+
+To wrap an element around a portion of text, select that text and hit Ctrl E or Command E (on a Mac).  
+   
+Press Control (Command on Mac) + Shift + V to validate your file.  
+  
+Press Control (Command on Mac) + Shift + Y to toggle Soft Line Wrap allowing you to see the encoding without horizontal scrolling.   
+  
+Press Control (Command on Mac) + Shift + S to save your file.  
+
+Press Control (Command on Mac) + Shift + P to automatically format and indent your file.  
