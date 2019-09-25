@@ -18,5 +18,5 @@ On the computer that you will primarily be using for this class, please download
 
 4. The final step is registering your copy of oXygen. **We will register oXygen together in class on Thursday.** _Do not worry about registering, setting up a free trial, or paying for the software._ For now, all you need to do is make sure the program is downloaded to your computer! 
 
-
+## Registering oXygen on Your Computer
 
