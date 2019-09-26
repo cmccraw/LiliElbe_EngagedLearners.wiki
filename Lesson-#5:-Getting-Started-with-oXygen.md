@@ -24,7 +24,7 @@ On the computer that you will primarily be using for this class, please download
   
 2. In the dialog box, copy and paste all lines of the license key. You will need to paste in the entire license key including the start and end markers.  
 
-## Example of license key start and end markers      
+### Example of license key start and end markers      
 ````
 ------START-LICENSE-KEY------
 
@@ -33,7 +33,7 @@ On the computer that you will primarily be using for this class, please download
 -------END-LICENSE-KEY-------
 ````  
   
-:point_right:**Don't worry if oXygen looks baffling at first—— we'll be orienting you to it!**:point_left:  
+:point_right:**Don't worry if oXygen looks baffling at first— we'll be orienting you to it!**:point_left:  
   
 # Tips for using oXygen  
 * The default oXygen layout is full of features and panels that may not be pertinent to you: you can customize your screen by closing all the smaller windows/boxes that surround the file you’re editing.  
