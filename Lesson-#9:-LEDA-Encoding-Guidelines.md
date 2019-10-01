@@ -1,1 +1,1 @@
-Lili Elbe Digital Archive Encoding Guidelines can be found here: https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md
+Lili Elbe Digital Archive Encoding Guidelines can be found here: https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md
