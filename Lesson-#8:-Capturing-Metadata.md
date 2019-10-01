@@ -8,7 +8,9 @@ The TEI Header (or the TEI document encoding completed in the `<teiHeader>` elem
 
 **[Download "RAW" XML containing the LEDA teiHeader template here.](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/TEIHeader_Template.xml)**   
 
-**Quick Link:** [List of Fall 2019 EL Encoders' Names + Initials](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Meet-Our-Engaged-Learners) 
+**Quick Link:** 
+- [List of Fall 2019 EL Encoders' Names + Initials](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Meet-Our-Engaged-Learners) 
+- [List of Other Project Team Members' Names + Initials](https://github.com/RJP43/LiliElbe_EngagedLearners/issues/35#issuecomment-476646163)
   
 ## Other Examples of `<teiHeader>` Elements     
 
