@@ -29,7 +29,7 @@ Additionally, your root XML element must be `<TEI>` and contain the TEI namespac
   
 If your document fails its schema validation, the square in the upper left corner turns red *(just as it does for a formedness error)*, only you’ll see a different error message for failing a validity check.   
   
-### Run a Validation Check-in `<oXygen/>`  
+### Run a Validation Check in `<oXygen/>`  
 To be sure you’re running a validity check, click the icon that looks like a red check-mark on a piece of paper, and `<oXygen/>` will run a fresh validation check. *(The keyboard shortcut on Windows for running a validation check is Ctrl+Shift+v, and on a Mac the shortcut is Cmd+Shift+v.)*
   
 # Lili Elbe Digital Archive Schema  
