@@ -25,5 +25,5 @@ Please add your name, pronouns, GitHub handle (@blahblah), and your initials in 
 - Dove Rebmann – she/her/hers - [@doverebmann](https://github.com/doverebmann) - DLR
 - Susan VanDerveer - she/her/hers - [@svanderveer](https://github.com/svanderveer) - SWV
 - Brenda Torres - she/her/hers - [@btorres34](https://github.com/btorres34) - BT
-- Molly Kaull  - she/her/hers - [@mollykaull](https://github.com/mollykaull) -
+- Molly Kaull  - she/her/hers - [@mollykaull](https://github.com/mollykaull) - MEK
 - Mylinh Lam - she/her/hers - [@MylinhLam213](https://github.com/MylinhLam213) - ML
