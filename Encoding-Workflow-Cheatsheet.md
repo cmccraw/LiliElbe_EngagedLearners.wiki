@@ -4,18 +4,18 @@ This page will walk you through the steps of our LEDA encoding process for lette
 
 **Quick Links:**
 - [**LEDA Encoding Guidelines**](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md)
-    - [**LEDA Prosopography**](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/ProjectDocs/LEDA_Prosopography.xml) (for key IDs)
-    - [**Complete Letter Example**](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/Examples/0000-00-00ThomsenTHoyer.xml)
-    - [**TEI Header Template**](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/TEIHeader_Template.xml)
-    - **TEI Header Metadata Spreadsheets**
-      - [**#1: "TEI Header Info for Supplemental Materials"**](https://docs.google.com/spreadsheets/d/1yrAgk_F5xjuH9PuGPC4IcQKpynV04X9tASpehm_9-vQ/edit#gid=0)
-      - [**#2: "LEDA Metadata Spreadsheet"**](https://docs.google.com/spreadsheets/d/1mjx2woFRvFUyuGWtDUyObjb6D2OXvWsbyIhWzeHwxZ8/edit?usp=sharing)
-     - [**LEDA ODD**](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/LEDA_ODD.rng) (for schema validation)
-    - **Team Member Initials/Refs**
-      - [Fall 2019 Engaged Learners](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Meet-Our-Engaged-Learners)
-      - [Additional LEDA Team Members](https://github.com/RJP43/LiliElbe_EngagedLearners/issues/35#issuecomment-476646163)
-    - Post technical questions/problems on our [GitHub Issues](https://github.com/cmccraw/LiliElbe_EngagedLearners/issues). If there is not a relevant Issue already open to comment on, create a new Issue with the "help wanted" label. Be sure to tag @cmccraw and your groupmates. 
-    - Post content-related questions/problems on your [Hour Tracking Spreadsheet](https://docs.google.com/spreadsheets/d/1pnN_HHr5SKX0AgF3wYu3F1XlqMcjZK-rfms4DCGTQug/edit?usp=sharing) under "Questions for the Editor(s)." These questions will be monitored by Dr. Caughie and Emily. 
+- [**LEDA Prosopography**](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/ProjectDocs/LEDA_Prosopography.xml) (for key IDs)
+- [**Complete Letter Example**](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/Examples/0000-00-00ThomsenTHoyer.xml)
+- [**TEI Header Template**](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/TEIHeader_Template.xml)
+- **TEI Header Metadata Spreadsheets:**
+  - [**#1: "TEI Header Info for Supplemental Materials"**](https://docs.google.com/spreadsheets/d/1yrAgk_F5xjuH9PuGPC4IcQKpynV04X9tASpehm_9-vQ/edit#gid=0)
+  - [**#2: "LEDA Metadata Spreadsheet"**](https://docs.google.com/spreadsheets/d/1mjx2woFRvFUyuGWtDUyObjb6D2OXvWsbyIhWzeHwxZ8/edit?usp=sharing)
+- [**LEDA ODD**](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/LEDA_ODD.rng) (for schema validation)
+- **Team Member Initials/Refs:**
+  - [Fall 2019 Engaged Learners](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Meet-Our-Engaged-Learners)
+  - [Additional LEDA Team Members](https://github.com/RJP43/LiliElbe_EngagedLearners/issues/35#issuecomment-476646163)
+- Post technical questions/problems on our [GitHub Issues](https://github.com/cmccraw/LiliElbe_EngagedLearners/issues). If there is not a relevant Issue already open to comment on, create a new Issue with the "help wanted" label. Be sure to tag @cmccraw and your groupmates. 
+- Post content-related questions/problems on your [Hour Tracking Spreadsheet](https://docs.google.com/spreadsheets/d/1pnN_HHr5SKX0AgF3wYu3F1XlqMcjZK-rfms4DCGTQug/edit?usp=sharing) under "Questions for the Editor(s)." These questions will be monitored by Dr. Caughie and Emily. 
 
 ## I. Getting Set Up
 
@@ -158,9 +158,9 @@ See [Prosopography Markup](https://github.com/cmccraw/LiliElbe_EngagedLearners/b
 
 1. Save your .xml file in your "LEDA Encoding" folder. 
 
-2. Update the file on GitHub (see: [Uploading and Downloading Files on GitHub](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%233%3A-Introduction-to-Version-Control-Software#uploading-files-on-the-github-web-interface))
+2. If there is not already an .xml file for your document on GitHub, simply upload the document to its folder in archivalMaterials. If you are updating a preexisting .xml file, either copy and paste your updated text into the GitHub file, or delete the old .xml file and upload the new .xml file. (See: [Uploading and Downloading Files on GitHub](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%233%3A-Introduction-to-Version-Control-Software#uploading-files-on-the-github-web-interface))
 
-3. When finished, tag Caroline on [Issue #10](https://github.com/cmccraw/LiliElbe_EngagedLearners/issues/10) to let her know that your document is ready for the next step.
+3. When finished, tag Caroline and your groupmates on [Issue #10](https://github.com/cmccraw/LiliElbe_EngagedLearners/issues/10) to let her know that your document is ready for the next step.
 
 ## VI. XML Proofing
 _forthcoming_
