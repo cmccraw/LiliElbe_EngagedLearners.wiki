@@ -1,0 +1,144 @@
+# LEDA Encoding Workflow Cheatsheet
+
+This page will walk you through the steps of our LEDA encoding process for letters and periodicals. Reference the [LEDA Encoding Guidelines](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md) for more specific questions. 
+
+**Quick Links:**
+
+## I. Getting Set Up
+
+1. Navigate to the file you will be working with on GitHub ```LiliElbe_EngagedLearners homepage >> ProjectDocs folder >> archivalMaterials >> Letters or Periodicals```, or click here for [archivalMaterials](https://github.com/cmccraw/LiliElbe_EngagedLearners/tree/master/ProjectDocs/archivalMaterials). 
+
+2. Download the word processing document (.doc, .docx) and the image file (.jpeg, .pdf). _**Use the image file for reference as needed, and the word doc to copy/paste text from.**_
+
+3. Open a new file in oXygen ```File >> New >> TEI >> All```
+
+4. Save file in your designated "LEDA Encoding" folder. ```File >> Save As >> documentName.xml``` (For example, _1931-03-06ElbeKnudsen.xml_). See ["Standardize XML Filename"](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md#standardize-xml-filename) for more details. 
+
+## II. Copy & Paste!
+
+1. Replace the first line (```<? xml Version=”1.0” encoding=”UTF-8?>```) through ```</teiHeader>``` with everything from the [TEI Header Template](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/TEIHeader_Template.xml). 
+
+2. **For Letters:**
+Replace everything from ```<text>``` through ```</text>``` with the following:
+
+```
+<text>
+  <body>  
+    <div type="original">
+    	<div rend="head" style="letter">
+            <!--letter head; often includes address lines (with <placeName> elements) and date (in <date> elements)use <p> elements to separate lines -->
+        </div>
+        <div rend="body">
+           <p><!--salutation; dear so and so--></p>
+           <!--<p> elements should be used for each of the paragraphs making up the letter body-->
+              <signed><!--transcription of signature in a linked <persName> element--></signed>  
+           <postscript>
+              <!--transcription of content written after signature by letter author; ps-->
+              <!--<p> elements should be used for each of the paragraphs making up postcript--> 
+           </postscript>
+         </div>
+    </div>
+    <div type="translation">
+    	<div rend="head" style="letter">
+            <!--letter head; often includes address lines (with <placeName> elements) and date (in <date> elements)use <p> elements to separate lines -->
+        </div>
+        <div rend="body">
+           <p><!--salutation; dear so and so--></p>
+           <!--<p> elements should be used for each of the paragraphs making up the letter body-->
+              <signed><!--transcription of signature in a linked <persName> element--></signed>  
+           <postscript>
+              <!--transcription of content written after signature by letter author; ps-->
+              <!--<p> elements should be used for each of the paragraphs making up postcript--> 
+           </postscript>
+         </div>
+    </div>
+  </body>
+</text>
+```
+See [letterExample_0000-00-00ThomsenTHoyer.xml](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/Examples/letterExample_0000-00-00ThomsenTHoyer.xml) as an example. 
+
+3. **For Periodicals (Journals, Magazines, Newspaper Articles):**
+Replace everything from ```<text>``` through ```</text>``` with the following:
+```
+<text>
+  <body>  
+    <div type="original">
+    	<div rend="head" style="periodical"><!--text that appears before headlines; could include title and date-->
+           <p>
+              <title><!--name of newspaper/mag/journal, if included in facsimile image otherwise delete--></title>
+              <date when="yyyy-mm-dd"><!--exact transcription of date, if included in facsimile image otherwise delete--></date>
+           </p>    
+     </div>
+     <div rend="headlines">
+         <list>
+              <item rend="primary"><!--text of main headline--></item>
+              <!--additional <item> elements with no @rend attribute value can be used to list sub-headlines-->
+         </list>
+     </div>
+     <div rend="body">
+     <!--<p> elements should be used for each of the paragraphs making up the article body-->
+     </div>
+    </div>
+    <div type="translation">
+    	<div rend="head" style="periodical"><!--text that appears before headlines; could include title and date-->
+           <p>
+              <title><!--name of newspaper/mag/journal, if included in facsimile image otherwise delete--></title>
+              <date when="yyyy-mm-dd"><!--exact transcription of date, if included in facsimile image otherwise delete--></date>
+           </p>    
+     </div>
+     <div rend="headlines">
+         <list>
+              <item rend="primary"><!--text of main headline--></item>
+              <!--additional <item> elements with no @rend attribute value can be used to list sub-headlines-->
+         </list>
+     </div>
+     <div rend="body">
+     <!--<p> elements should be used for each of the paragraphs making up the article body-->
+     </div>
+    </div>
+  </body>
+</text>
+```
+See [periodicalExample_Sanheden.xml](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/Examples/periodicalExample_Sanheden.xml) as an example. 
+
+4. Copy and paste the text from your document's word doc into the body of the XML doc.
+
+## III. Metadata
+1. Remove any unneeded sections of the TEI Header (when in doubt, don't remove and leave an encoder note). 
+
+2. For now, don't worry about any of the link addresses. 
+
+3. Add your name to the "Encoding Completed By" [respStmt](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md#responsibility-stmts-and-source-attributes).
+
+4. Fill in any metadata that you can, drawing from the two metadata spreadsheets:
++ [**#1: "TEI Header Info for Supplemental Materials"**](https://docs.google.com/spreadsheets/d/1yrAgk_F5xjuH9PuGPC4IcQKpynV04X9tASpehm_9-vQ/edit#gid=0)
++ [**#2: "LEDA Metadata Spreadsheet"**](https://docs.google.com/spreadsheets/d/1mjx2woFRvFUyuGWtDUyObjb6D2OXvWsbyIhWzeHwxZ8/edit?usp=sharing)
+
+5. Leave **Encoder Notes** if you have any questions, using the following format:
+```<!-- Encoder Initials:yyyy-mm-dd: Encoder comment here.-->```
+
+## IV. Body Text
+
+1. Add ```<p>``` tags around paragraphs
+
+2. Tag people (```<persName key="lili">Mrs. Lili Elvenes</persName>```) and places (```<placeName key="dresden">Dresden</placeName>```) using key IDs from the **_[LEDA_Prosopography.xml](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/ProjectDocs/LEDA_Prosopography.xml)_**
+
+See [Prosopography Markup](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md#prosopography-markup) for more details.
+
+3. [Mimicking Print Stylistic Renderings]()
+
+4. [Footnotes/Endnotes]()
+
+5. [Additions, Deletions, Annotations]()
+
+6. [Capturing Special Characters]()
+
+7. [Adding Editor, Translator, Encoder Notes]()
+
+## V. Saving and Uploading
+
+## VI. XML Proofing
+_forthcoming_
+
+## VII. HTML Proofing
+_forthcoming_
