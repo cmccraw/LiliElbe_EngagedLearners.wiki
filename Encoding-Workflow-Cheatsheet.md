@@ -154,7 +154,11 @@ See [Prosopography Markup](https://github.com/cmccraw/LiliElbe_EngagedLearners/b
 
 7. [Adding Editor, Translator, Encoder Comments](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md#editortranslator-comments)
 
-## V. Saving and Uploading
+## V. Checking for Errors
+
+Make sure your XML is well-formed by seeing if oXygen presents any errors; make corrections accordingly. Reference [Introduction to XML](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%236:-Introduction-to-Encoding:-XML) if needed.
+
+## VI. Saving and Uploading
 
 1. Save your .xml file in your "LEDA Encoding" folder. 
 
@@ -162,8 +166,8 @@ See [Prosopography Markup](https://github.com/cmccraw/LiliElbe_EngagedLearners/b
 
 3. When finished, tag Caroline and your groupmates on [Issue #10](https://github.com/cmccraw/LiliElbe_EngagedLearners/issues/10) to let her know that your document is ready for the next step.
 
-## VI. XML Proofing
+## VII. XML Proofing
 _forthcoming_
 
-## VII. HTML Proofing
+## VIII. HTML Proofing
 _forthcoming_
