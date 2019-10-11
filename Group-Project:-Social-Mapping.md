@@ -1,1 +1,5 @@
-Social mapping resources will go here!
+- https://rawgraphs.io/
+- https://cdh.unc.edu/resources/tools/
+- https://www.census.gov/dataviz/visualizations/stem/stem-html/
+- https://mina-loy.com/maps/loys-social-network/
+- https://www.tableau.com/
