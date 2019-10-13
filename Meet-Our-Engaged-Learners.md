@@ -27,3 +27,6 @@ Please add your name, pronouns, GitHub handle (@blahblah), and your initials in 
 - Brenda Torres - she/her/hers - [@btorres34](https://github.com/btorres34) - BT
 - Molly Kaull  - she/her/hers - [@mollykaull](https://github.com/mollykaull) - MEK
 - Mylinh Lam - she/her/hers - [@MylinhLam213](https://github.com/MylinhLam213) - ML
+---
+### Copy and paste the following to tag everyone:
+_@cmccraw @ProfPLC @melezovic @kdabral @d-bahe @coconnell22 @JBrockland @orionelrod @msimmons5 @natashaaranda @mfries2 @Phyhall @meehanjm @lpatriciobellizzi @m-nesbitt @doverebmann @svanderveer @btorres34 @mollykaull @MylinhLam213_
