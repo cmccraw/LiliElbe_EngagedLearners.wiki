@@ -9,7 +9,7 @@ Here are some tips for healthy computer habits:
 * Consider investing in [blue light reflecting glasses](https://www.pixeleyewear.com/?gclid=Cj0KCQjwiILsBRCGARIsAHKQWLNIhnxJ-kbEm0UIDVtzyxTzoBu937MLyBK-xzTqQn_19glO-6izeisaAojiEALw_wcB).
 * Use eye drops.
 * Make sure your computer screen isn't brighter than its surroundings (turn on lights, adjust screen brightness). 
-* Take breaks!
+* Take breaks! Stretch! Move your body!
 
 **Sources:**
 - https://www.webmd.com/eye-health/prevent-digital-eyestrain
