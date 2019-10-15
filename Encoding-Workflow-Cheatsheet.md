@@ -3,19 +3,21 @@
 This page will walk you through the steps of our LEDA encoding process for letters and periodicals. Reference the [LEDA Encoding Guidelines](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md) for more specific questions. 
 
 **Quick Links:**
-- [**LEDA Encoding Guidelines**](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md)
-- [**LEDA Prosopography**](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/ProjectDocs/LEDA_Prosopography.xml) (for key IDs)
-- [**Complete Letter Example**](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/Examples/0000-00-00ThomsenTHoyer.xml)
-- [**TEI Header Template**](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/TEIHeader_Template.xml)
-- **TEI Header Metadata Spreadsheets:**
+- :star: [**Encoding Workflow Cheatsheet**](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Encoding-Workflow-Cheatsheet) :star: - _Step-by-step guide for encoding, XML proofing, and HTML proofing supplemental archival materials for LEDA._
+- [**LEDA Encoding Guidelines**](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md) - _Reference-style list of specific LEDA encoding rules._
+- [**LEDA Prosopography**](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/ProjectDocs/LEDA_Prosopography.xml) - _For locating key IDs for people and places._
+- [**Sample Encoded Documents**](https://github.com/cmccraw/LiliElbe_EngagedLearners/tree/master/ProjectDocs/encodingExamples) - _Finished encoded documents, for reference._ ```(LiliElbe_EngagedLearners >> ProjectDocs >> encodingExamples)```
+- [**TEI Header Template**](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/TEIHeader_Template.xml) - _Blank LEDA TEI header to be copy and pasted._
+- **TEI Header Metadata Spreadsheets** - _For locating metadata about archival material to include in the TEI header._
   - [**#1: "TEI Header Info for Supplemental Materials"**](https://docs.google.com/spreadsheets/d/1yrAgk_F5xjuH9PuGPC4IcQKpynV04X9tASpehm_9-vQ/edit#gid=0)
   - [**#2: "LEDA Metadata Spreadsheet"**](https://docs.google.com/spreadsheets/d/1mjx2woFRvFUyuGWtDUyObjb6D2OXvWsbyIhWzeHwxZ8/edit?usp=sharing)
-- [**LEDA ODD**](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/LEDA_ODD.rng) (for schema validation)
-- **Team Member Initials/Refs:**
+- [**LEDA ODD**](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/LEDA_ODD.rng) - _For schema validation during XML proofing._
+- **Team Member Initials/Refs** - _For attributing credit to LEDA team members in respStmts in the TEI header._
   - [Fall 2019 Engaged Learners](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Meet-Our-Engaged-Learners)
   - [Additional LEDA Team Members](https://github.com/RJP43/LiliElbe_EngagedLearners/issues/35#issuecomment-476646163)
-- Post technical questions/problems on our [GitHub Issues](https://github.com/cmccraw/LiliElbe_EngagedLearners/issues). If there is not a relevant Issue already open to comment on, create a new Issue with the "help wanted" label. Be sure to tag @cmccraw and your groupmates. 
-- Post content-related questions/problems on your [Hour Tracking Spreadsheet](https://docs.google.com/spreadsheets/d/1pnN_HHr5SKX0AgF3wYu3F1XlqMcjZK-rfms4DCGTQug/edit?usp=sharing) under "Questions for the Editor(s)." These questions will be monitored by Dr. Caughie and Emily. 
+- **Questions?**
+  - Post technical questions/problems on our [GitHub Issues](https://github.com/cmccraw/LiliElbe_EngagedLearners/issues). If there is not a relevant Issue already open to comment on, create a new Issue with the "help wanted" label. Be sure to tag @cmccraw and your groupmates. 
+  - Post content-related questions/problems on your [Hour Tracking Spreadsheet](https://docs.google.com/spreadsheets/d/1pnN_HHr5SKX0AgF3wYu3F1XlqMcjZK-rfms4DCGTQug/edit?usp=sharing) under "Questions for the Editor(s)." These questions will be monitored by Dr. Caughie and Emily. 
 
 ## I. Getting Set Up
 
@@ -69,7 +71,7 @@ Replace everything from ```<text>``` through ```</text>``` with the following:
 </text>
 
 ```
-See [letterExample_0000-00-00ThomsenTHoyer.xml](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/Examples/letterExample_0000-00-00ThomsenTHoyer.xml) as an example. 
+See [letterExample_0000-00-00ThomsenTHoyer.xml](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingExamples/0000-00-00ThomsenTHoyer.xml) as an example. 
 
 3. **For Periodicals (Journals, Magazines, Newspaper Articles):**
 Replace everything from ```<text>``` through ```</text>``` with the following:
@@ -118,7 +120,7 @@ Replace everything from ```<text>``` through ```</text>``` with the following:
 </text>
 
 ```
-See [periodicalExample_Sanheden.xml](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/Examples/periodicalExample_Sanheden.xml) as an example. 
+See [periodicalExample_Sanheden.xml](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingExamples/Sanheden.xml) as an example. 
 
 4. Copy and paste the text from your document's word doc into the body of the XML doc.
 
@@ -167,7 +169,38 @@ Make sure your XML is well-formed by seeing if oXygen presents any errors; make 
 3. When finished, tag Caroline and your groupmates on [Issue #10](https://github.com/cmccraw/LiliElbe_EngagedLearners/issues/10) to let her know that your document is ready for the next step.
 
 ## VII. XML Proofing
-_forthcoming_
+
+_When downloading files **you must be aware of where you save your project files** (so you can access them in oXygen and re-upload them after proofing) **and the file type (i.e. `.xml`, `.txt`, **`.rng`**)** of the files you are downloading/saving._
+  
+
+1. Have the XML file that you want to proof downloaded to your computer and stored in a specific folder (for example, create a folder called "_LEDA Encoding_" on your Desktop, and put the XML file there).
+
+2. Then download the [`LEDA_ODD.rng`](https://raw.githubusercontent.com/cmccraw/LiliElbe_EngagedLearners/master/ProjectDocs/LEDA_ODD.rng) file **TO THE SAME FOLDER** where your XML file is. 
+
+** **_When downloading the schema please note the file type must be `.rng`! If you download the schema and it comes in as a `.txt` file type your XML will not validate correctly!_**
+
+** _Because the schema is being updated regularly, **you must download the schema fresh to your local computer at the start of EVERY WORK SESSION**! You can simply delete any old versions of LEDA_ODD.rng that are on your computer._
+
+3. With the XML file open in Oxygen [associate the TEI-based LEDA schema to your XML](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%237:-Introduction-to-Encoding:-Schematizing-&-TEI#how-to-associate-the-lili-elbe-digital-archives-tei-based-schema):
+  - In the XML document you wish to validate against the schema, navigate to the taskbar and click ``` Document >> Schema >> Associate Schema```
+  - Click on the file folder to browse your computer and locate your schema file (LEDA_ODD.rng)
+  - Click ```ok```; oXygen should insert a superscript that looks like this:
+```<?xml-model href="LEDA_ODD.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>```
+
+- The above schema line with REPLACE the TEI schema lines in your XML file; therefore, it should appear after the XML prolog but before the root element (```<TEI xmlns="http://www.tei-c.org/ns/1.0">```). 
+
+4. Run a validation che (which is the same as XML proofing) by clicking the icon that looks like a red check mark on a sheet of paper, and oXygen will run a fresh validation check. If your document fails its schema validation, the square in the upper left corner turns red and you can click through the errors to try and fix them. 
+
+** **TIPS** **
+Take note of your XML's structural hierarchy. Remember to use oXygen features that help you see the entirety of your file -- for example, it might be useful to use the soft-wrap feature in oXygen to avoid horizontal scrolling. Hold  `ctrl` or `cmd` (on Mac) + `shift` + `y` to invoke soft-wrap. 
+
+The errors highlighted by the schema validation will direct your attention to some of the problematic encoding of you XML file; however, you must reference the [encoding guidelines](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md) to verify your XML has all of the components that make up the basic structural hierarchy of your text type. 
+
+5. Read through the XML and be sure all of the people and places are encoded (see [Prosopography Markup section in the Guidelines](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md#prosopography-markup)) and properly linked to the correct `key` attribute-value assigned in the `xml:id` of each person and place in our [`LEDA_Prosopography.xml`](https://raw.githubusercontent.com/cmccraw/LiliElbe_EngagedLearners/master/ProjectDocs/LEDA_Prosopography.xml). 
+
+If you are working on a file with a translation you will also need to implement our [Translation Segmentation markup](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md#texts-with-translations).  
+
+6. Finally, upload your new XML to the its specific document folder in ```archivalMaterials``` on GitHub.
 
 ## VIII. HTML Proofing
 _forthcoming_
