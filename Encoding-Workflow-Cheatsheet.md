@@ -181,7 +181,7 @@ _When downloading files **you must be aware of where you save your project files
 
 - The above schema line with REPLACE the TEI schema lines in your XML file; therefore, it should appear after the XML prolog but before the root element (```<TEI xmlns="http://www.tei-c.org/ns/1.0">```). 
 
-4. Run a validation che (which is the same as XML proofing) by clicking the icon that looks like a red check mark on a sheet of paper, and oXygen will run a fresh validation check. If your document fails its schema validation, the square in the upper left corner turns red and you can click through the errors to try and fix them. 
+4. Run a validation check (which is the same as XML proofing) by clicking the icon that looks like a red check mark on a sheet of paper, and oXygen will run a fresh validation check. If your document fails its schema validation, the square in the upper left corner turns red and you can click through the errors to try and fix them. 
 
 ** **TIPS** **
 Take note of your XML's structural hierarchy. Remember to use oXygen features that help you see the entirety of your file -- for example, it might be useful to use the soft-wrap feature in oXygen to avoid horizontal scrolling. Hold  `ctrl` or `cmd` (on Mac) + `shift` + `y` to invoke soft-wrap. 
