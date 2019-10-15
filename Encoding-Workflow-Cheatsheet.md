@@ -160,15 +160,7 @@ See [Prosopography Markup](https://github.com/cmccraw/LiliElbe_EngagedLearners/b
 
 Make sure your XML is well-formed by seeing if oXygen presents any errors; make corrections accordingly. Reference [Introduction to XML](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%236:-Introduction-to-Encoding:-XML) if needed.
 
-## VI. Saving and Uploading
-
-1. Save your .xml file in your "LEDA Encoding" folder. 
-
-2. If there is not already an .xml file for your document on GitHub, simply upload the document to its folder in archivalMaterials. If you are updating a preexisting .xml file, either copy and paste your updated text into the GitHub file, or delete the old .xml file and upload the new .xml file. (See: [Uploading and Downloading Files on GitHub](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%233%3A-Introduction-to-Version-Control-Software#uploading-files-on-the-github-web-interface))
-
-3. When finished, tag Caroline and your groupmates on [Issue #10](https://github.com/cmccraw/LiliElbe_EngagedLearners/issues/10) to let her know that your document is ready for the next step.
-
-## VII. XML Proofing
+## VI. XML Proofing
 
 _When downloading files **you must be aware of where you save your project files** (so you can access them in oXygen and re-upload them after proofing) **and the file type (i.e. `.xml`, `.txt`, **`.rng`**)** of the files you are downloading/saving._
   
@@ -200,7 +192,13 @@ The errors highlighted by the schema validation will direct your attention to so
 
 If you are working on a file with a translation you will also need to implement our [Translation Segmentation markup](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md#texts-with-translations).  
 
-6. Finally, upload your new XML to the its specific document folder in ```archivalMaterials``` on GitHub.
+## VII. Saving and Uploading
+
+1. Save your .xml file in your "LEDA Encoding" folder. 
+
+2. If there is not already an .xml file for your document on GitHub, simply upload the document to its folder in archivalMaterials. If you are updating a preexisting .xml file, either copy and paste your updated text into the GitHub file, or delete the old .xml file and upload the new .xml file. (See: [Uploading and Downloading Files on GitHub](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%233%3A-Introduction-to-Version-Control-Software#uploading-files-on-the-github-web-interface))
+
+3. When finished, tag Caroline and your groupmates on [Issue #10](https://github.com/cmccraw/LiliElbe_EngagedLearners/issues/10) to let her know that your document is ready for the next step.
 
 ## VIII. HTML Proofing
 _forthcoming_
