@@ -15,6 +15,7 @@ This page will walk you through the steps of our LEDA encoding process for lette
 - **Team Member Initials/Refs** - _For attributing credit to LEDA team members in respStmts in the TEI header._
   - [Fall 2019 Engaged Learners](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Meet-Our-Engaged-Learners)
   - [Additional LEDA Team Members](https://github.com/RJP43/LiliElbe_EngagedLearners/issues/35#issuecomment-476646163)
+- [**Using Git Through Command Line**](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/Git_BasicCommands.md)
 - **Questions?**
   - Post technical questions/problems on our [GitHub Issues](https://github.com/cmccraw/LiliElbe_EngagedLearners/issues). If there is not a relevant Issue already open to comment on, create a new Issue with the "help wanted" label. Be sure to tag @cmccraw and your groupmates. 
   - Post content-related questions/problems on your [Hour Tracking Spreadsheet](https://docs.google.com/spreadsheets/d/1pnN_HHr5SKX0AgF3wYu3F1XlqMcjZK-rfms4DCGTQug/edit?usp=sharing) under "Questions for the Editor(s)." These questions will be monitored by Dr. Caughie and Emily. 
