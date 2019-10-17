@@ -149,15 +149,17 @@ See [periodicalExample_Sanheden.xml](https://github.com/cmccraw/LiliElbe_Engaged
 
 See [Prosopography Markup](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md#prosopography-markup) for more details.
 
-3. [Mimicking Print Stylistic Renderings](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md#mimicking-print-stylistic-renderings)
+3. Dates: ```<date when="yyyy-mm-dd"><!--exact transcription of date, if included in facsimile image otherwise delete--></date>```
 
-4. [Footnotes/Endnotes](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md#footnotes--endnotes)
+4. [Mimicking Print Stylistic Renderings](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md#mimicking-print-stylistic-renderings)
 
-5. [Additions, Deletions, Annotations](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md#encoding-tricky-transcriptions)
+5. [Footnotes/Endnotes](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md#footnotes--endnotes)
 
-6. [Capturing Special Characters](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md#capturing-special-characters)
+6. [Additions, Deletions, Annotations](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md#encoding-tricky-transcriptions)
 
-7. [Adding Editor, Translator, Encoder Comments](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md#editortranslator-comments)
+7. [Capturing Special Characters](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md#capturing-special-characters)
+
+8. [Adding Editor, Translator, Encoder Comments](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md#editortranslator-comments)
 
 ## V. Checking for Errors
 
