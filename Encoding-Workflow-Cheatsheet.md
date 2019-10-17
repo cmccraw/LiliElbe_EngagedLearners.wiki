@@ -21,6 +21,8 @@ This page will walk you through the steps of our LEDA encoding process for lette
 
 ## I. Getting Set Up
 
+** _**If working in [command line](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/Git_BasicCommands.md), YOU MUST PULL before you start working!**_ **
+
 1. Navigate to the file you will be working with on GitHub ```LiliElbe_EngagedLearners homepage >> ProjectDocs folder >> archivalMaterials >> Letters or Periodicals```, or click here for [archivalMaterials](https://github.com/cmccraw/LiliElbe_EngagedLearners/tree/master/ProjectDocs/archivalMaterials). 
 
 2. Download the word processing document (.doc, .docx) and the image file (.jpeg, .pdf). _**Use the image file for reference as needed, and the word doc to copy/paste text from.**_
@@ -199,6 +201,8 @@ If you are working on a file with a translation you will also need to implement 
 2. If there is not already an .xml file for your document on GitHub, simply upload the document to its folder in archivalMaterials. If you are updating a preexisting .xml file, either copy and paste your updated text into the GitHub file, or delete the old .xml file and upload the new .xml file. (See: [Uploading and Downloading Files on GitHub](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Lesson-%233%3A-Introduction-to-Version-Control-Software#uploading-files-on-the-github-web-interface))
 
 3. When finished, tag Caroline and your groupmates on [Issue #10](https://github.com/cmccraw/LiliElbe_EngagedLearners/issues/10) to let her know that your document is ready for the next step.
+
+**OR, see [Using Git Through Command Line](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/Git_BasicCommands.md) to pull/push your changes.**
 
 ## VIII. HTML Proofing
 _forthcoming_
