@@ -116,7 +116,7 @@ For those who are daring, here are instructions for how to go about working with
 Now if you use the command `ls` you should see a new folder called "LiliElbe_EngagedLearners"  
   
 **Committing via Command Line**  
-*Please see our detailed walk-through here - [Git_BasicCommands.md](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/Git_BasicCommands.md)*  
+*Please see our detailed walk-through here - [Git_BasicCommands.md](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/Git_BasicCommands.md)*  
 1. Open terminal / command line shell
 2. Navigate to repo.
 3. `git pull`
