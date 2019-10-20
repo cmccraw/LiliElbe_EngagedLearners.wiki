@@ -208,11 +208,10 @@ If you are working on a file with a translation you will also need to implement 
 **OR, see [Using Git Through Command Line](https://github.com/cmccraw/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/Git_BasicCommands.md) to pull/push your changes.**
 
 ## VIII. HTML Proofing
-# Proofing HTML
  
 _Here is the step-by-step process of proofing HTML:_  
 
-## Preparing to Proof
+### Preparing to Proof
 1. Download HTML file to be proofed from its respective folder in ```archivalMaterials```.
 
 2. Have the facsimile images of the original document ready to view (easiest way is to download them from the same ```archivalMaterials``` folder). 
@@ -223,7 +222,7 @@ _Here is the step-by-step process of proofing HTML:_
   - In the `<head>` element you will see this line: `<link rel="stylesheet" href="../../includes/main.css" />`  
   - Replace the line above with this: `<link rel="stylesheet" href="main.css" />`      
   
-##  Proofing HTML   
+###  Proofing HTML   
 1.  Open the HTML file that you downloaded in your web browser (Chrome, Firefox, etc.) by double-clicking on it, or by right clicking on the file, choosing ```Open With``` and select your web browser. 
  
 2. In each HTML proofing view, it is listed what the various color coding and text styles indicate. You should first look over the file to be sure all parts of the document are rendering in the HTML. For example: if your file has a postscript does it appear in the HTML? Are people/places showing up as tagged?
