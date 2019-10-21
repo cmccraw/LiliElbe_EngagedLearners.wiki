@@ -16,13 +16,14 @@ _Here is the step-by-step process of proofing HTML:_
 ##  Proofing HTML   
 1.  Open the HTML file that you downloaded in your web browser (Chrome, Firefox, etc.) by double-clicking on it, or by right clicking on the file, choosing ```Open With``` and select your web browser. 
  
-2. In each HTML proofing view, it is listed what the various color coding and text styles indicate. You should first look over the file to be sure all parts of the document are rendering in the HTML. For example: if your file has a postscript does it appear in the HTML? Are people/places showing up as tagged?
+2. In each HTML proofing view, it is listed what the various color coding and text styles indicate. You should first look over the file to be sure all parts of the document are rendering in the HTML. For example: if your file has a postscript does it appear in the HTML? 
 
 Also check for:
   - typos
   - correct numbering (if applicable)
   - make sure both original and translation appear (if applicable)
-  - make sure all parts of the letter are appearing (salutations, dates, etc.)
+  - make sure all parts of the letter appear (salutations, dates, footnotes, etc.)
+  - check that all people and places are appropriately tagged (e.g., Berlin is not tagged as Copenhagen)
 
 3. Use the facsimile images to confirm that all aspects of the letter are encoded and are appearing correctly.
 
