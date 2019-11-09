@@ -22,16 +22,27 @@ _Here is the step-by-step process of proofing HTML:_
  
 2. Check for the following aspects in the HTML reading view in your browser:
 
-- [ ] Reference the .docx transcription and facsimile image(s) to confirm that all components of the document are represented (dates, signatures, postscripts, etc.)
-- [ ] Reference the .docx transcription and facsimile image(s) to confirm that paragraph breaks are accurate
-- [ ] Reference the .docx transcription to confirm that all translator and editor notes are appearing
-- [ ] Check people and place tags (hover over text in green to confirm that tags are correct, i.e. Paris is not tagged as "Dresden" etc.; also note if anything should be tagged that isn't)
-- [ ] Confirm that all tagged people, strikethroughs, etc. are present in both original and translation
-- [ ] Look for general typos and errors
-- [ ] Review header information 
-- [ ] Check for any encoder comments in the XML file on GitHub
+:one: Reference the .docx transcription and facsimile image(s) to confirm that all components of the document are represented (dates, signatures, postscripts, etc.)</br>
+
+:two: Reference the .docx transcription and facsimile image(s) to confirm that paragraph breaks are accurate</br>
+
+:three: Reference the .docx transcription to confirm that all translator and editor notes are appearing</br>
+
+:four: Check people and place tags (hover over text in green to confirm that tags are correct, i.e. Paris is not tagged as "Dresden" etc.; also note if anything should be tagged that isn't)</br>
+
+:five: Confirm that all tagged people, strikethroughs, etc. are present in both original and translation</br>
+
+:six: Look for general typos and errors</br>
+
+:seven: Review header information</br>
+
+:eight: Check for any encoder comments in the XML file on GitHub</br>
 
 4. Mark any errors or questions on the [HTML Proofing Corrections](https://docs.google.com/spreadsheets/d/14u5E9qRmaMs51TSS6GdRaHztSNG_KAuKKD1r5sRwcE4/edit?usp=sharing) spreadsheet.
+
+If you are comfortable editing XML, you can make corrections directly to the XML file on GitHub (just mark the error on the spreadsheet, and how you corrected it under "Change Made and By Whom.").
+
+If you would rather someone else correct the XML, just fill in the green columns and under "Needs Further Attention From" mark ```Encoder```.
 
 5. Move item to next stage on the [Encoding Project Board](https://github.com/cmccraw/LiliElbe_EngagedLearners/projects/5).
   
