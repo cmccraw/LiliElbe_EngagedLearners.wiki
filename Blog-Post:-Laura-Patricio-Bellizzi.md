@@ -16,7 +16,7 @@ As an individual, working closely with an empowering instructor and her team, I 
 Encoded:  
 ```<p><persName key=“wegenerE”>Einar Wegener</persName> was a strange guy. He both went to the theatre and to cafes just before I had surgery.</p>```
 
-Translated:
+Translated:  
 Einar Wegener was a strange guy. He both went to the theatre and to cafes just before I had surgery.
 
 With great detail, from a technologically infused vantage point, I transcended examining Lili Elbe's life from lectures, text, and pictures. Supplementally, I was afforded the profound opportunity to look at Lili and her plight from a multi-dimensional perspective. HTML proofing had me reading, re-reading, translating, and collaborating with editors. It had me line by line, stroke by stroke reviewing the words, the heart, the soul, the pain, the happiness, and in the impending physical demise of Lili.  Being immersed, intimately, and directly into Lili's narrative has been profoundly and emotionally impactful. As I write this, I am tearing up. Why? Because the very essence of this experience has shifted my paradigmatic outlook in terms of the LGBTQAI demographics. Lili's struggles, triumphs, and tragedies resonated within my heart. I will never look at her transgender community the same again. 
