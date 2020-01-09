@@ -1,6 +1,7 @@
-## _My Experience with the Lili Elbe Digital Archive_ - Orion Elrod
-_December 5, 2019_
-
+# _My Experience with the Lili Elbe Digital Archive_
+**By Orion Elrod**  
+_December 5, 2019_  
+  
 When I initially joined this project, I have to admit that I had no idea what I was getting into. To my understanding, I enrolled in a traditional women in literature class where I would read Toni Morrison and Margaret Atwood, write a few essays, and finish the semester. As the start of the semester approached, however, it became clear that this was not the case. After reading the syllabus, I realized that by happy accident, I had joined a project that was much larger than a typical class. Despite the unexpected challenges that this iterative work entails, having the privilege to work on the Lili Elbe digital archive has been the best part of my college experience thus far. By working on the encoding team, I have not only gained valuable technological skills, I have also been given the opportunity as someone in the trans community to contribute to a free academic resource that helps tell one of the many historical stories of gender variance.  
 
 My first class assignment was to orient myself with trans history as well as the narrative _Man into Woman_, the story of  Lili Elbe who is one of the first documented patients to receive gender reassignment surgery. In class, we discussed the facts of Lili Elbe’s life as they were presented in  the narrative as well as the more subjective questions of how we should present her life in the archive. Because we are presenting a collation, or a side-by-side comparison of multiple different witnesses of the narrative, our decisions in the narrative can change the perception of what was significant in Elbe’s life. If we focused solely on her surgeries, for example, we would be pushing a narrative that gender variance is mostly about physical transition instead of psychological experience. Having this power forced us to think critically about how the collation group should approach their work in the future to avoid misrepresenting her life. 
