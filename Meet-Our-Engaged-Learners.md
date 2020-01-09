@@ -4,7 +4,7 @@
 - **Dr. Caughie** (Professor) – she/her/hers – [@ProfPLC](https://github.com/ProfPLC) – PLC
 - **Caroline McCraw** (Technical Instructor) - she/her/hers - [@cmccraw](https://github.com/cmccraw) - CCM
 
-## Fall 2019 Engaged Learners:
+## Fall 2019 Engaged Learners (+ Blog Posts):
 - **Natasha Aranda** - she/her/hers - [@natashaaranda](https://github.com/natashaaranda) - NMA
   - :memo: [Blog Post](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Blog-Post:-Natasha-Aranda)
 - **Diosa Bahe** – she/her/hers – [@d-bahe](https://github.com/d-bahe) – DB
