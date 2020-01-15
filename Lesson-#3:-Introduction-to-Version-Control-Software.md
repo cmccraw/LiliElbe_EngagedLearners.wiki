@@ -53,7 +53,7 @@ You have the option to work with GitHub directly through the GitHub web interfac
 
 1. Navigate to the file on GitHub
 2. **To copy/paste the file content:** Click the button that says "Raw" in the upper right corner of the file content. This will show you the "raw" text content/code that you may then copy and paste elsewhere.
-3. **To download a file:** _Right-click_ on the button that says "Raw" and select "Save Link As..." to save the file to your computer. 
+3. **To download a file:** _Right-click_ on the button that says "Raw" and select "Save Link As..." to save the file to your computer. You can also right-click on the hyperlinked filename (with a blue underline) and select "Save Link As...".
 
 # Markdown 
 
