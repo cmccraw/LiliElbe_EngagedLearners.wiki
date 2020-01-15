@@ -49,7 +49,7 @@ _**Note:** If you have HTML proofed in the past, you may notice that this step h
 
     - _Each item has its own sheet at the bottom of the spreadsheet page._
 
-4. If you are comfortable editing XML, **make corrections** directly to the XML file on **GitLab** (linked to directly on the [Project Board](https://github.com/cmccraw/LiliElbe_EngagedLearners/projects/6). Still mark the error on the spreadsheet, along with how you corrected it under "Change Made and By Whom." 
+4. If you are comfortable editing XML, **make corrections** directly to the XML file on **GitLab** (linked to directly on the [Project Board](https://github.com/cmccraw/LiliElbe_EngagedLearners/projects/6)). Still mark the error on the spreadsheet, along with how you corrected it under "Change Made and By Whom." 
 
     - If you would rather someone else correct the XML, just fill in the green columns and under "Needs Further Attention From" mark ```Encoder```.  
     - If you have encountered an issue that needs Caroline's attention, write ```Caroline``` under "Needs Further Attention From."
