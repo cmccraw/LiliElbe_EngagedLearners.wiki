@@ -7,7 +7,7 @@
 ## Fall 2019 Engaged Learners (+ Blog Posts):
 - **Natasha Aranda** - she/her/hers - [@natashaaranda](https://github.com/natashaaranda) - NMA
   - :memo: [Blog Post](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Blog-Post:-Natasha-Aranda)
-- **Diosa Bahe** – she/her/hers – [@d-bahe](https://github.com/d-bahe) – DB
+- **Diosa Bahe** – she/her/hers – [@d-bahe](https://github.com/d-bahe) – DEB
   - :memo: [Blog Post](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Blog-Post:-Diosa-Bahe)
 - **Josh Brockland** - he/him/his - [@JBrockland](https://github.com/JBrockland) - JB
   - :memo: [Blog Post](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki/Blog-Post:-Josh-Brockland)
